@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://metronome.aben.io/sitemap.xml
